@@ -5,8 +5,8 @@ export const CONTACT = {
 } as const
 
 export const DEFAULT_WHATSAPP_MESSAGE =
-  "שלום ג׳ריקו, אשמח לבדוק אפשרות לעבודה. מצורפות תמונות של השטח. מדובר ב־[פרקט / שטיח / דק / תיקון]. המיקום הוא [עיר]. תודה."
+  "שלום ג׳ריקו, אשמח להתייעץ לגבי פרקט/ריצוף. מצרף תמונה של המקום."
 
-export function getWhatsAppUrl(message: string = DEFAULT_WHATSAPP_MESSAGE): string {
+export function getWhatsAppUrl(message = DEFAULT_WHATSAPP_MESSAGE) {
   return `${CONTACT.waBaseUrl}${encodeURIComponent(message)}`
 }

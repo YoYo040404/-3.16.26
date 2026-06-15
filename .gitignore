@@ -15,3 +15,13 @@ next.user-config.*
 node_modules/
 .next/
 .DS_Store
+
+# Playwright MCP temp files
+.playwright-mcp/
+
+# Verification screenshots
+verify-*.jpeg
+verify-*.png
+
+# npm lockfile (this repo uses pnpm)
+package-lock.json
