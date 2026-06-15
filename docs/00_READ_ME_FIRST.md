@@ -33,6 +33,26 @@
 - תיקונים: פרקט שהתנפח, רווחים, חריקות, שטיח שהתרומם, דק שהתעייף
 - ייעוץ בבית הלקוח — מאושר
 
+## שלב אסטרטגי נוכחי — V0 Strategy Restructure
+
+הויז׳ואל הבסיסי שוחזר ואושר. הקומיט הבטוח הוא `952eed6 feat: restore Jeriko v0 visual baseline` על הברנ׳ `jeriko-concept-a-build`.
+
+הברנ׳ לעבודה הבא: `jeriko-v0-strategy-restructure`.
+
+**לא לגעת ב-main. לא למזג. לא לפרוס. לא לעשות redesign from scratch.**
+
+תהליך השלב הנוכחי:
+
+1. מחקר ישראלי + סנכרון מסמכים ← **כאן עכשיו**
+2. אישור ארכיטקטורת מקטעים
+3. Claude Design refresh — שמירה על V0 baseline
+4. Claude Code implementation — restructure לפי מסמך 18
+5. Playwright QA — דסקטופ 1280px ומובייל 390px
+6. Build check
+7. User review
+
+---
+
 ## סדר קריאה מומלץ
 
 1. `01_PROJECT_CONTEXT.md`
@@ -50,6 +70,11 @@
 13. `13_CLAUDE_DESIGN_WORKFLOW.md`
 14. `14_AI_ASSET_AND_VIDEO_WORKFLOW.md`
 15. `15_AUTOMATED_PROJECT_WORKFLOW.md`
+16. `16_CLAUDE_CODE_TOOLS_AND_SKILLS.md`
+17. `17_ISRAELI_MARKET_RESEARCH.md` ← מחקר שוק ישראלי — חובה לקרוא
+18. `18_SECTION_ARCHITECTURE_PLAN.md` ← ארכיטקטורת המקטעים המאושרת
+19. `19_CLAUDE_DESIGN_REFRESH_BRIEF.md` ← פרומפט ל-Claude Design
+20. `20_CLAUDE_CODE_IMPLEMENTATION_PROMPT_DRAFT.md` ← טיוטת פרומפט לבנייה (לא לבצע עדיין)
 
 ## עקרון על
 

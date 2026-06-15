@@ -30,7 +30,7 @@
 
 ---
 
-## מקור אמת
+## מקור אמת — V0 Strategy Restructure
 
 לפני כל עבודת בנייה משמעותית, לקרוא:
 
@@ -38,13 +38,18 @@
 - `01_PROJECT_CONTEXT.md`
 - `02_CLAIM_SAFETY.md`
 - `03_HEBREW_COPY_VOC_SYSTEM.md`
+- `04_COMPETITOR_RESEARCH_STARTER.md`
 - `05_LANDING_PAGE_MASTER_DIRECTION.md`
+- `09_NEXT_ROADMAP.md`
 - `11_SEO_LOCAL_STRUCTURE.md`
 - `12_QA_CHECKLIST.md`
-- `14_AI_ASSET_AND_VIDEO_WORKFLOW.md`
+- `13_CLAUDE_DESIGN_WORKFLOW.md`
 - `15_AUTOMATED_PROJECT_WORKFLOW.md`
+- `16_CLAUDE_CODE_TOOLS_AND_SKILLS.md`
 - `COPY_FINAL_V3.md`
-- `ASSET_PLAN_V3.md`
+- `17_ISRAELI_MARKET_RESEARCH.md`
+- `18_SECTION_ARCHITECTURE_PLAN.md`
+- `19_CLAUDE_DESIGN_REFRESH_BRIEF.md`
 
 ---
 
@@ -105,11 +110,23 @@
 
 לא להעתיק סגנון. לא ליצור מראה יוקרתי מדי, SaaS, AI template או אפקטים מוגזמים.
 
+### Vercel MCP
+
+להשתמש **לבדיקת מצב בלבד**: readiness, deployment status.
+
+**לא לפרוס בלי אישור מפורש של המשתמש.**
+
+### Magic / 21st.dev MCP
+
+להשתמש **רק אחרי שהאסטרטגיה נעולה** — לא לפני. מיועד להשראה ל-UI: hero treatment, cards, sticky CTA, subtle motion.
+
+לא להעתיק סגנון. לא ליצור מראה SaaS / יוקרתי / AI template.
+
 ### Google Drive / Gmail / Calendar / Spotify / Shopify
 
-לא להשתמש בפרויקט הזה אלא אם המשתמש מבקש במפורש.
+**לא להשתמש בפרויקט הזה** אלא אם המשתמש מבקש במפורש.
 
-Shopify לא רלוונטי לדף הנחיתה הזה.
+Gmail, Calendar, Spotify ו-Shopify — לא רלוונטיים לדף נחיתה זה.
 
 ---
 

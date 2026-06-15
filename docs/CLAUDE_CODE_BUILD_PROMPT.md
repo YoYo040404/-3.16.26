@@ -1,5 +1,16 @@
 # CLAUDE_CODE_BUILD_PROMPT — Jeriko Espinoza Landing Page V3
 
+## Status — V0 Strategy Restructure
+
+> **This prompt is now superseded for the current restructure phase.**
+> For the active implementation task, use `20_CLAUDE_CODE_IMPLEMENTATION_PROMPT_DRAFT.md` instead.
+>
+> Safe checkpoint: branch `jeriko-concept-a-build`, commit `952eed6 feat: restore Jeriko v0 visual baseline`.
+> Working branch: `jeriko-v0-strategy-restructure`.
+> Do not touch main. Do not redesign from scratch. Preserve the V0 visual baseline.
+
+---
+
 ## Role
 You are a senior Claude Code implementation agent, UX/UI frontend architect, Hebrew RTL landing-page builder, and Vercel-ready Next.js engineer.
 
@@ -8,10 +19,10 @@ Build a high-quality Hebrew RTL landing page for Jeriko Espinoza.
 This must feel like a polished Israeli local-service landing page, not a generic contractor template and not an AI-looking page.
 
 ## Project folder
-Work in the current folder:
+Work in the current repo:
 
 ```text
-jeriko-landing-v3
+C:\Users\yaniv\Downloads\jeriko-old-base-rebuild
 ```
 
 Expected structure:
@@ -34,19 +45,28 @@ Before editing code, read all relevant project source files in `docs/`:
 01_PROJECT_CONTEXT.md
 02_CLAIM_SAFETY.md
 03_HEBREW_COPY_VOC_SYSTEM.md
+04_COMPETITOR_RESEARCH_STARTER.md
 05_LANDING_PAGE_MASTER_DIRECTION.md
-08_ASSET_SHOT_LIST.md
+09_NEXT_ROADMAP.md
 11_SEO_LOCAL_STRUCTURE.md
 12_QA_CHECKLIST.md
-14_AI_ASSET_AND_VIDEO_WORKFLOW.md
+13_CLAUDE_DESIGN_WORKFLOW.md
 15_AUTOMATED_PROJECT_WORKFLOW.md
 16_CLAUDE_CODE_TOOLS_AND_SKILLS.md
 COPY_FINAL_V3.md
-ASSET_PLAN_V3.md
-Jeriko_Espinoza_use.pptx
+17_ISRAELI_MARKET_RESEARCH.md
+18_SECTION_ARCHITECTURE_PLAN.md
+19_CLAUDE_DESIGN_REFRESH_BRIEF.md
 ```
 
-Treat `COPY_FINAL_V3.md`, `05_LANDING_PAGE_MASTER_DIRECTION.md`, `01_PROJECT_CONTEXT.md`, `02_CLAIM_SAFETY.md`, and `ASSET_PLAN_V3.md` as the most important build sources.
+Also inspect:
+- `app/page.tsx`
+- `components/concept-b.tsx`
+- `lib/contact.ts`
+- `public/assets/jeriko/logo/logo.png`
+- `public/assets/jeriko/real/jericho-portrait.jpg`
+
+Treat `COPY_FINAL_V3.md`, `05_LANDING_PAGE_MASTER_DIRECTION.md`, `18_SECTION_ARCHITECTURE_PLAN.md`, `01_PROJECT_CONTEXT.md`, and `02_CLAIM_SAFETY.md` as the most important build sources.
 
 ## Strategic source of truth
 Approved concept:
@@ -234,25 +254,25 @@ Never label AI assets as “עבודות שלנו”.
 Never use AI faces pretending to be Jeriko.
 Never present placeholders as verified real work.
 
-## Required page sections
-Build according to `COPY_FINAL_V3.md`:
+## Required page sections — V0 Strategy Restructure (13 sections)
 
-1. Minimal header — business name, WhatsApp, phone
-2. Hero — approved H1, subhead, CTA buttons, warm visual/video area
-3. Service / area strip — Gush Dan and Center, installations, upgrades, repairs, home consultation
-4. “שדרוג או תיקון — מה צריך אצלכם?”
-5. “איך אני עובד”
-6. Lead service cards:
-   - פרקטים ו־SPC/למינציה
-   - שטיחים מקיר לקיר
-   - דקים למרפסת ולחצר
-   - תיקונים וחידושים
-7. Supporting service chips
-8. “איך זה עובד” — 3 steps
-9. Contact block — short form, WhatsApp, phone
-10. Sticky mobile CTA — WhatsApp primary, phone secondary
+Build according to `18_SECTION_ARCHITECTURE_PLAN.md`:
 
-You may add small visual dividers or trust microcopy, but do not add fake claims.
+1. Minimal header — name, field, WhatsApp, phone
+2. Hero — approved H1, subhead with service+area, WhatsApp CTA, phone CTA, cinematic V0 visual
+3. Trust strip — 20+ years, fair warranty, response within a few hours, home consultation
+4. Audience/situation section — new apartment, renovation, old floor, before moving in, repair
+5. Material/choice guidance — “לא בטוחים מה מתאים?” — based on floor condition, budget
+6. Services overview — 4 cards only: parquet/SPC/laminate, carpets, decks, repairs/renewals
+7. Process — send photo → check → advice/visit → installation/repair
+8. Human/Jeriko section — real portrait only (`jericho-portrait.jpg`), warm personal tone
+9. Visual/material section — real assets if available; TEMP_AI_ASSET otherwise. Never “עבודות שלנו” on AI.
+10. Local area — Gush Dan and Central Israel
+11. FAQ — at least 7 questions: substrate, existing floor, photo, warranty, response, area, repair+install
+12. Final CTA — send photo on WhatsApp / call now
+13. Sticky mobile CTA — WhatsApp primary, phone secondary, check 390px
+
+Do not add fake claims, fake reviews, fake ratings, or fake customer names.
 
 ## Claim safety
 Do not invent:

@@ -6,7 +6,7 @@
 
 הפרויקט צריך להיות אוטומטי ככל האפשר, אבל לא עיוור. יש checkpoints קצרים שבהם המשתמש מאשר כיוון לפני שמתקדמים.
 
-## מקור אמת V3
+## מקור אמת — V0 Strategy Restructure
 
 קונספט:
 
@@ -20,93 +20,67 @@ Hero:
 
 הדף מוכר התקנות חדשות, שדרוג רצפה קיימת, SPC/למינציה, שטיחים ודקים — וגם תיקונים וחידושים. לא למקד את הדף רק בתקלות.
 
-## עיקרון עבודה
+**נקודת פתיחה נעולה:**
+- ברנ׳ בטוח: `jeriko-concept-a-build`
+- קומיט בטוח: `952eed6 feat: restore Jeriko v0 visual baseline`
+- ברנ׳ עבודה: `jeriko-v0-strategy-restructure`
+- ה-V0 visual baseline מאושר: dark, warm, cinematic, material-first.
+- לא לשנות כיוון ויז׳ואלי. לא לעשות redesign from scratch.
 
-המערכת עושה את העבודה הכבדה:
+## תהליך עבודה עדכני — V0 Strategy Restructure
 
-- מחקר מתחרים.
-- השראות מחו״ל.
-- כיוון עיצוב.
-- תכנון דף.
-- יצירת תמונות AI.
-- יצירת וידאו AI זמני.
-- כתיבת קופי עברי.
-- בניית דף.
-- QA.
+```
+Research + MD sync
+→ Section architecture (18_SECTION_ARCHITECTURE_PLAN.md)
+→ Claude Design refresh (19_CLAUDE_DESIGN_REFRESH_BRIEF.md)
+→ Claude Code implementation (20_CLAUDE_CODE_IMPLEMENTATION_PROMPT_DRAFT.md)
+→ Playwright visual QA (desktop 1280px + mobile 390px)
+→ Build check (npm run build)
+→ User review
+```
 
-המשתמש מאשר רק החלטות גדולות:
+המשתמש מאשר החלטות גדולות:
 
-1. כיוון עיצוב.
-2. סגנון תמונות.
-3. קופי ראשי.
-4. גרסה מוכנה לבדיקה.
+1. כיוון עיצוב / Claude Design output.
+2. ארכיטקטורת מקטעים.
+3. גרסה מוכנה לבדיקה אחרי QA.
 
-## שלב 1 — Research Agent
+**לא להמשיך לשלב הבא בלי אישור מפורש.**
 
-תפקיד:
-למצוא דפי נחיתה טובים ורלוונטיים.
+## שלב 1 — Research Agent ✅ הושלם
 
-מחקר חובה:
+תוצאה: `17_ISRAELI_MARKET_RESEARCH.md`
 
-- 5 מתחרים ישראלים בתחום פרקטים / שטיחים / רצפות.
-- 8–12 דפי flooring / hardwood / vinyl / SPC / carpet מחו״ל.
-- 3 דפי שירות מקומיים חזקים שלא בהכרח קשורים לרצפה, אבל ממירים טוב.
+ממצאים עיקריים:
+- שלושה כיוונים חלשים שחוזרים אצל מתחרים ישראלים (מחיר, SEO כבד, קטלוג).
+- ההזדמנות של ג׳ריקו: דף קצר, חם, אישי, WhatsApp-first, עם CTA "שלחו תמונה".
+- 6 דברים שישראלים מחפשים לפני בחירת מתקין — כולל ריצוף קיים, תשתית, מי מגיע.
+- דפוסים טובים ורעים לאמץ / להימנע.
 
-מה להוציא:
+## שלב 2 — Strategy Agent ✅ הושלם
 
-- מבנה hero.
-- CTA.
-- איך מציגים התקנה חדשה ושדרוג.
-- איך מציגים שירותים.
-- איך מציגים before/after בלי זיוף.
-- איך מציגים אמון.
-- מה נראה ישן / גרוע.
-- מה אפשר להתאים לעברית RTL.
+תוצאה: `18_SECTION_ARCHITECTURE_PLAN.md`
 
-תוצאה:
-`competitor-research-summary.md`
+13 מקטעים בסדר CRO-driven:
+Header → Hero → Trust strip → Audience/situation → Material guidance → Services (4) → Process → Human/Jeriko → Visual/material → Local area → FAQ → Final CTA → Sticky mobile CTA.
 
-## שלב 2 — Strategy Agent
+## שלב 3 — Claude Design Refresh ← **הצעד הבא**
 
 תפקיד:
-להפוך את המחקר לכיוון לדף.
+לשמר V0 baseline ולשפר ריתמוס, היררכיה, trust placement ו-WhatsApp-first flow.
 
-תוצאה:
+**לא עיצוב מחדש. לא redesign from scratch.**
 
-- מסר מרכזי.
-- קהל יעד.
-- מבנה דף.
-- סדר sections.
-- CTA logic.
-- מה אסור להגיד.
-- מה צריך להוכיח.
-- איך לאזן התקנות חדשות מול תיקונים.
-
-## שלב 3 — Claude Design Agent
-
-תפקיד:
-להוציא כיוון עיצוב לפי הקונספט המאושר.
-
-חובה:
-
-- RTL Hebrew.
-- mobile-first.
-- צבעים.
-- פונטים.
-- layout.
-- hero סביב “כשהרצפה עשויה נכון, כל הבית מרגיש אחרת”.
-- sticky CTA.
-- image/video strategy.
-- לא דף תיקונים בלבד.
+פרומפט מוכן: `19_CLAUDE_DESIGN_REFRESH_BRIEF.md`
 
 לא לכתוב קוד עדיין.
 
-תוצאה:
-
-- concept מאושר.
-- wireframe.
-- design tokens.
-- asset direction.
+תוצאה צפויה:
+- אבחון UX קצר.
+- כיוון ויז׳ואלי מעודכן שמשמר V0.
+- המלצות hero, trust strip, services, visual section.
+- wireframe בעברית RTL, מקטע אחרי מקטע.
+- הערות מדויקות לשלב Claude Code.
 
 ## שלב 4 — AI Asset Agent
 

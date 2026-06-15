@@ -89,6 +89,35 @@
 - שהשירות מתאים גם לשדרוג/התקנה וגם לתיקון.
 - שיש 20+ שנות ניסיון, שנה אחריות הוגנת ומענה תוך כמה שעות.
 
+## ארכיטקטורת מקטעים — V0 Strategy Restructure
+
+לוודא שהמקטעים מופיעים בסדר הזה:
+
+1. Header מינימלי
+2. Hero — H1 מאושר + CTA + visual V0
+3. Trust strip מיד אחרי ה-Hero
+4. Audience/situation section — דירה חדשה / שיפוץ / ריצוף קיים / תיקון
+5. Material/choice guidance — “לא בטוחים מה מתאים?”
+6. Services overview — 4 קבוצות בלבד
+7. Process — 4 שלבים: תמונה → בדיקה → כיוון → התקנה
+8. Human/Jeriko section — תמונה אמיתית בלבד
+9. Visual/material section — TEMP_AI_ASSET אם אין אמיתי, לא “עבודות שלנו”
+10. Local area — גוש דן והמרכז
+11. FAQ — 7 שאלות לפחות סביב ריצוף קיים, תשתית, תמונה, אחריות, אזור
+12. Final CTA
+13. Sticky mobile CTA
+
+## בדיקות V0 Baseline
+
+- הדף שומר על כיוון V0: dark, warm, cinematic, material-first.
+- אין redesign from scratch.
+- אין SaaS gradients / template AI / generic contractor look.
+- אין “עבודות שלנו” על TEMP_AI_ASSET.
+- אין פנים AI של ג׳ריקו.
+- Trust strip מופיע לפני שירותים.
+- Audience/situation section מופיע לפני services.
+- FAQ מופיע לפני CTA סופי.
+
 ## חסימות
 
 לא לפרסם אם:
@@ -99,3 +128,6 @@
 - claims לא מאומתים מעבר למה שאושר.
 - הדף נראה כמו תבנית AI.
 - הדף נראה כמו “תיקון פרקט בלבד” ולא משקף התקנות ושדרוגים.
+- ה-V0 visual baseline לא נשמר.
+- יש fake reviews, fake ratings, fake gallery, fake customer names.
+- SPC/למינציה מוצג ללא הסתייגות תשתית.

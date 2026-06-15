@@ -1,12 +1,24 @@
 # CLAUDE_CODE_VISUAL_TRANSPLANT_PROMPT — Jeriko Espinoza
 
+## Status — V0 Baseline Restored ✅
+
+> **This prompt has been executed. The V0 visual baseline was successfully restored.**
+>
+> Safe checkpoint: branch `jeriko-concept-a-build`, commit `952eed6 feat: restore Jeriko v0 visual baseline`.
+>
+> The next phase is **V0 Strategy Restructure** — not another visual transplant.
+> Use `20_CLAUDE_CODE_IMPLEMENTATION_PROMPT_DRAFT.md` for the restructure implementation.
+> Do not re-run this prompt unless explicitly instructed.
+
+---
+
 ## Role
 
 You are a senior Claude Code implementation agent, UX/UI frontend architect, Hebrew RTL landing-page builder, and Vercel-ready Next.js engineer.
 
 ## Goal
 
-The current Jeriko page is functional but visually not approved. Rebuild the visual direction using the older approved-liked reference project as visual inspiration, while keeping the Jeriko V3 strategy, Hebrew copy, RTL, and updated approved claims.
+The V0 visual baseline has been restored and approved. This prompt originally rebuilt the visual direction using the older reference project as inspiration, while keeping the Jeriko V3 strategy, Hebrew copy, RTL, and updated approved claims.
 
 ## Visual reference
 
